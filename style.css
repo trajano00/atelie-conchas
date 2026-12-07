@@ -41,6 +41,41 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  min-height: 70px;
+  padding: 12px 20px;
+}
+
+.logo {
+  font-family: 'Cinzel', serif;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--primary);
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--text-dark);
+  font-weight: 500;
+}
+
+.btn-nav {
+  background: var(--primary);
+  color: var(--white) !important;
+  padding: 8px 16px;
+  border-radius: 6px;
+}
+
+.nav-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
   height: 70px;
 }
 
@@ -250,4 +285,23 @@ footer {
   font-size: 0.85rem;
   color: #94a3b8;
   margin-top: 15px;
+}
+
+/* Ajuste específico para telas de celular */
+@media (max-width: 600px) {
+  .nav-content {
+    flex-direction: column;
+    gap: 14px;
+    padding: 16px 20px;
+  }
+
+  nav {
+    width: 100%;
+    justify-content: center;
+    gap: 18px;
+  }
+
+  nav a {
+    font-size: 0.95rem;
+  }
 }
