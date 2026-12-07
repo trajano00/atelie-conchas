@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ateliê Conchas | Arte Sacra e Personalizados</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Cabeçalho -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">Ateliê Conchas</a>
+      <nav>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato" class="btn-nav">Encomendar</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Banner Principal (Hero) -->
+  <section class="hero">
+    <div class="container hero-content">
+      <!-- Substitua pelo caminho da logo na pasta img -->
+      <img src="img/logo_atelie.jpeg" alt="Logo Ateliê Conchas" class="hero-logo">
+      <h1>Ateliê Conchas</h1>
+      <p class="slogan">"O Axé que sai do mar e abraça a sua fé."</p>
+      <p class="sub">Peças exclusivas e personalizadas feitas à mão por Amanda Sampaio. Envios para todo o Brasil.</p>
+      <a href="#catalogo" class="btn-primary">Explorar Catálogo</a>
+    </div>
+  </section>
+
+  <!-- Catálogo com Filtros -->
+  <section id="catalogo" class="catalogo">
+    <div class="container">
+      <h2>Nossas Criações</h2>
+      
+      <!-- Botões de Filtro -->
+      <div class="filtros">
+        <button class="filtro-btn ativo" data-categoria="todos">Todos</button>
+        <button class="filtro-btn" data-categoria="fios">Fios de Conta</button>
+        <button class="filtro-btn" data-categoria="tacas">Taças & Copos</button>
+        <button class="filtro-btn" data-categoria="artefatos">Espelhos & Artefatos</button>
+      </div>
+
+      <!-- Grade de Produtos -->
+      <div class="produtos-grid">
+        
+        <!-- Card 1 -->
+        <div class="produto-card" data-categoria="artefatos">
+          <img src="img/espelhoox.png" alt="Espelho Sereia / Iemanjá">
+          <div class="produto-info">
+            <span class="tag">Artefatos</span>
+            <h3>Espelho Encanto do Mar</h3>
+            <p>Espelho de mão artesanal decorado com pérolas, conchas naturais e estrela-do-mar.</p>
+            <button class="btn-whats" onclick="encomendar('Espelho Encanto do Mar')">Encomendar no WhatsApp</button>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="produto-card" data-categoria="fios">
+          <img src="img/guiaie.png" alt="Fio de Conta com Búzios">
+          <div class="produto-info">
+            <span class="tag">Fios de Conta</span>
+            <h3>Guia Personalizada com Búzios</h3>
+            <p>Confeccionada sob medida com búzios naturais, firmas e pingentes específicos.</p>
+            <button class="btn-whats" onclick="encomendar('Guia Personalizada com Búzios')">Encomendar no WhatsApp</button>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="produto-card" data-categoria="tacas">
+          <img src="img/taca_7.jpg" alt="Taça Personalizada">
+          <div class="produto-info">
+            <span class="tag">Taças & Copos</span>
+            <h3>Taça Personalizada Luxo</h3>
+            <p>Taça decorada artesanalmente com pedrarias, rosas e acabamentos exclusivos.</p>
+            <button class="btn-whats" onclick="encomendar('Taça Personalizada Luxo')">Encomendar no WhatsApp</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre -->
+  <section id="sobre" class="sobre">
+    <div class="container sobre-content">
+      <h2>Sobre o Ateliê</h2>
+      <p>Criado por <strong>Amanda Sampaio</strong> em São Paulo, o Ateliê Conchas nasce do respeito, da fé e do cuidado com cada detalhe. Cada fio de conta, taça, espelho ou artefato é produzido de forma única e personalizada, respeitando a energia e a intenção de cada cliente.</p>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer id="contato">
+    <div class="container footer-content">
+      <p><strong>Ateliê Conchas</strong> • São Paulo - SP • Envios para todo o Brasil</p>
+      <div class="social-links">
+        <a href="https://instagram.com/atelieconchas" target="_blank">Instagram (@atelieconchas)</a>
+      </div>
+      <p class="dev-credit">Desenvolvido por <strong>Rodrigo Oliveira</strong></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
